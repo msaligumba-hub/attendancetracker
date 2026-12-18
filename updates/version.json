@@ -1,6 +1,6 @@
 {
-  "version": "1.11.0",
-  "zip": "SchoolAttendance-app-1.11.0.zip",
-  "sha256": "e14e5bb85e69646cf9e2bf15f9286d8fb9cf26749f7b504f407ea00f8dcecaca",
-  "notes": "Backup computer: a second computer on the school Wi-Fi keeps a copy of all records and can take over."
+  "version": "1.11.1",
+  "zip": "SchoolAttendance-app-1.11.1.zip",
+  "sha256": "1d834a243d94f3b0e2583278584eb1c187d9306d64ff432ed9c64dc536758198",
+  "notes": "Update address field: a pasted GitHub link works, a wrong value shows a clear message, and empty goes back to the school's default."
 }
