@@ -1,6 +1,6 @@
 {
-  "version": "1.12.0",
-  "zip": "SchoolAttendance-app-1.12.0.zip",
-  "sha256": "948c2be0bb0b61834ad8bc9375ac496c6c108693ec51a95a3a0509b6efaffccb",
-  "notes": "Secure phone link: use your own web name (attendanceqr.marksph.art) with a free certificate so phones show no warning."
+  "version": "1.12.1",
+  "zip": "SchoolAttendance-app-1.12.1.zip",
+  "sha256": "2d7b608e05ca89e40aef0e5f6f0805224f35f3a22c631d0720b07e6c539b07dc",
+  "notes": "Phone certificates renew by themselves every day without a restart, and fall back to the computer's own certificate if the secure link ends."
 }
