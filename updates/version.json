@@ -1,6 +1,6 @@
 {
-  "version": "1.11.2",
-  "zip": "SchoolAttendance-app-1.11.2.zip",
-  "sha256": "372fe8c481b283825eaf473aa97833fe0a08b41cf2b495d5a9fe4bbdf39c7bc7",
-  "notes": "Fixes the blank screen (error: not found) after installing: the app screens were missing from the install."
+  "version": "1.11.3",
+  "zip": "SchoolAttendance-app-1.11.3.zip",
+  "sha256": "2d1174d9934f54801b463254e81a3afe374b3654e10b661061667b678341ce40",
+  "notes": "Teacher phone scanner: bigger camera view and bigger target box, sharper camera picture."
 }
