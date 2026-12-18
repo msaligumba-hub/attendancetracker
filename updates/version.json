@@ -1,6 +1,6 @@
 {
-  "version": "1.11.3",
-  "zip": "SchoolAttendance-app-1.11.3.zip",
-  "sha256": "2d1174d9934f54801b463254e81a3afe374b3654e10b661061667b678341ce40",
-  "notes": "Teacher phone scanner: bigger camera view and bigger target box, sharper camera picture."
+  "version": "1.12.0",
+  "zip": "SchoolAttendance-app-1.12.0.zip",
+  "sha256": "948c2be0bb0b61834ad8bc9375ac496c6c108693ec51a95a3a0509b6efaffccb",
+  "notes": "Secure phone link: use your own web name (attendanceqr.marksph.art) with a free certificate so phones show no warning."
 }
